@@ -154,7 +154,7 @@
 1. The Image Processing Handbook, 7th Edition (2016)
 2. Rafael C. Gonzalez, Richard E. Woods (2017). *Digital Image Processing* (4th ed.). Pearson FT Press.
 3. Davies, E. R. (2017). *Computer Vision: Principles, Algorithms, Applications, Learning* (5th ed.). Academic Press.
-4. Tyagi, V. (2018). Understanding digital image processing (Vol. 1). Boca Raton: CRC Press.
+4. Tyagi, V. (2018). Understanding Digital Image Processing. Boca Raton: CRC Press.
 5. Illustrated Handbook of Digital Image Processing (2019)
 6. Tyler, Christopher W. (2019). *Computer Vision: From Surfaces to 3D Objects*. CRC Press.
 7. Distante, A., Distante, C., Distante, W., & Wheeler. (2020). Handbook of image processing and computer vision (Vol. 432).  Gemany: Springer International Publishing.

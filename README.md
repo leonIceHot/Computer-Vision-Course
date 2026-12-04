@@ -165,13 +165,10 @@
 9. Szeliski, R. (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer.
    - https://link.springer.com/book/10.1007/978-3-030-34372-9
 10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
-11. Zhang, Y. J. (2023). *3-D Computer Vision: Principles, Algorithms and Applications*. Springer.
-   - https://link.springer.com/book/10.1007/978-981-19-7580-6
-12. Zhang, Y. J. (2024). 3D Computer Vision: Foundations and Advanced Methodologies (pp. 1-469). Singapore: Springer.
-   - https://link.springer.com/book/10.1007/978-981-19-7603-2
-13.  Torralba, A., Isola, P., & Freeman, W. T. (2024). *Foundations of Computer Vision*. MIT Press.
-   - https://visionbook.mit.edu/
-14.  Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
+11. Zhang, Y. J. (2023). [3-D Computer Vision: Principles, Algorithms and Applications](https://link.springer.com/book/10.1007/978-981-19-7580-6). Springer.
+12. Zhang, Y. J. (2024). [3D Computer Vision: Foundations and Advanced Methodologies](https://link.springer.com/book/10.1007/978-981-19-7603-2) (pp. 1-469). Singapore: Springer.
+13. Torralba, A., Isola, P., & Freeman, W. T. (2024). [Foundations of Computer Vision](https://visionbook.mit.edu/). MIT Press.    
+14. Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
 15. Digital Image Processing Using Python: A comprehensive guide to the fundamentals of digital image processing (2025)
 16. Mastering Computer Vision with PyTorch 2.0: Discover, Design, and Build Cutting-Edge High Performance Computer Vision Solutions with PyTorch 2.0 and Deep Learning Techniques (2025)
 17. Nixon, M., & Aguado, A. S. (2025). *Feature Extraction and Image Processing for Computer Vision* (5th ed.). Academic Press.
@@ -181,11 +178,9 @@
 21. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
 
 #### Machine Learning Systems:
-1. Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI 
-    - https://github.com/harvard-edge/cs249r_book
-2. Vijay Janapa Reddi (2026). *Introduction to Machine Learning Systems*. The MIT Press
-    - https://mlsysbook.ai/vol1/
-3. Vijay Janapa Reddi (2027). *Scaling Machine Learning Systems*. The MIT Press
-    -  https://mlsysbook.ai/vol2/
+1. [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI](https://github.com/harvard-edge/cs249r_book)
+2. Vijay Janapa Reddi (2026). [Introduction to Machine Learning Systems](https://mlsysbook.ai/vol1/). The MIT Press
+3. Vijay Janapa Reddi (2027). [Scaling Machine Learning Systems](https://mlsysbook.ai/vol2/). The MIT Press
+    
 
 

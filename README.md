@@ -90,7 +90,7 @@
 flowchart TD
     Core["貫穿主軸：OpenCV 5.x 核心框架 ＋ AI 輔助開發（Claude / Gemini / ChatGPT）"]
 
-    subgraph Track1["基礎與 2D 視覺核心（CH0 – CH16）"]
+    subgraph Track1 ["基礎與 2D 視覺核心（CH0 – CH16）"]
         direction LR
         S1["第一階段：基礎入門與數位影像本質<br/>（CH0 – CH2）<br/>環境與繪圖 · 取樣量化 · 色彩空間"]
         S2["第二階段：幾何與像素級基礎運算<br/>（CH3 – CH6）<br/>仿射與透視 · 算術遮罩 · 閾值 · 形態學"]
@@ -99,16 +99,15 @@ flowchart TD
         S1 --> S2 --> S3 --> S4
     end
 
-    subgraph Track2["進階 3D、多模態與工程落地（CH17 – CH23）"]
+    subgraph Track2 ["進階 3D、多模態與工程落地（CH17 – CH23）"]
         direction LR
         S5["第五階段：從 3D 幾何視覺到多模態模型（CH17 – CH20）<br/>相機校正與雙目 · SfM 與單目深度 · NeRF / 3DGS · 視覺基礎模型"]
         S6["第六階段：視覺系統部署與工程化（CH21 – CH23）<br/>低位元量化與邊緣加速 · 高併發推論與 Visual MLOps · 產業專題"]
         S5 --> S6
     end
 
-    Core -.-> S1
-    S1 ~~~ S5
-    S4 --> S5
+    Core -.-> Track1
+    Track1 --> Track2
 ```
 
 ### 第一階段：基礎入門與數位影像本質（CH0 – CH2）

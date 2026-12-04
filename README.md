@@ -269,6 +269,7 @@ flowchart TD
 3. Vijay Janapa Reddi (2027). [Scaling Machine Learning Systems](https://mlsysbook.ai/vol2/). The MIT Press
 
 #### Journal
+##### Object Detection
 1. Murat, A. A., & Kiran, M. S. (2025). A comprehensive review on YOLO versions for object detection. Engineering Science and Technology, an International Journal, 70, 102161.
 2. Sapkota, R., Flores-Calero, M., Qureshi, R., Badgujar, C., Nepal, U., Poulose, A., ... & Karkee, M. (2025). YOLO advances to its genesis: A decadal and comprehensive review of the You Only Look Once (YOLO) series. Artificial Intelligence Review, 58(9), 274.
 3. Sun, Y., Sun, Z., & Chen, W. (2024). The evolution of object detection methods. Engineering Applications of Artificial Intelligence, 133, 108458.

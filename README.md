@@ -270,16 +270,16 @@ flowchart TD
 
 #### Journal
 ##### Deep Learning
-1. Miri Rekavandi, A., Rashidi, S., Boussaid, F., Hoefs, S., Akbas, E., & Bennamoun, M. (2025). Transformers in small object detection: A benchmark and survey of state-of-the-art. ACM Computing Surveys, 58(3), 1-33.
-2. Liu, X., Zhang, C., Huang, F., Xia, S., Wang, G., & Zhang, L. (2025). Vision mamba: A comprehensive survey and taxonomy. IEEE Transactions on Neural Networks and Learning Systems.
-3. Papa, L., Russo, P., Amerini, I., & Zhou, L. (2024). A survey on efficient vision transformers: algorithms, techniques, and performance benchmarking. IEEE transactions on pattern analysis and machine intelligence, 46(12), 7682-7700.
-4. Han, K., Wang, Y., Chen, H., Chen, X., Guo, J., Liu, Z., ... & Tao, D. (2022). A survey on vision transformer. IEEE transactions on pattern analysis and machine intelligence, 45(1), 87-110.
+1. Liu, X., Zhang, C., Huang, F., Xia, S., Wang, G., & Zhang, L. (2025). Vision mamba: A comprehensive survey and taxonomy. IEEE Transactions on Neural Networks and Learning Systems.
+2. Papa, L., Russo, P., Amerini, I., & Zhou, L. (2024). A survey on efficient vision transformers: algorithms, techniques, and performance benchmarking. IEEE transactions on pattern analysis and machine intelligence, 46(12), 7682-7700.
+3. Han, K., Wang, Y., Chen, H., Chen, X., Guo, J., Liu, Z., ... & Tao, D. (2022). A survey on vision transformer. IEEE transactions on pattern analysis and machine intelligence, 45(1), 87-110.
 
 ##### Object Detection
 1. Murat, A. A., & Kiran, M. S. (2025). A comprehensive review on YOLO versions for object detection. Engineering Science and Technology, an International Journal, 70, 102161.
-2. Sapkota, R., Flores-Calero, M., Qureshi, R., Badgujar, C., Nepal, U., Poulose, A., ... & Karkee, M. (2025). YOLO advances to its genesis: A decadal and comprehensive review of the You Only Look Once (YOLO) series. Artificial Intelligence Review, 58(9), 274.
-3. Sun, Y., Sun, Z., & Chen, W. (2024). The evolution of object detection methods. Engineering Applications of Artificial Intelligence, 133, 108458.
-4. Zou, Z., Chen, K., Shi, Z., Guo, Y., & Ye, J. (2023). Object detection in 20 years: A survey. Proceedings of the IEEE, 111(3), 257-276.
+2. Miri Rekavandi, A., Rashidi, S., Boussaid, F., Hoefs, S., Akbas, E., & Bennamoun, M. (2025). Transformers in small object detection: A benchmark and survey of state-of-the-art. ACM Computing Surveys, 58(3), 1-33.
+3. Sapkota, R., Flores-Calero, M., Qureshi, R., Badgujar, C., Nepal, U., Poulose, A., ... & Karkee, M. (2025). YOLO advances to its genesis: A decadal and comprehensive review of the You Only Look Once (YOLO) series. Artificial Intelligence Review, 58(9), 274.
+4. Sun, Y., Sun, Z., & Chen, W. (2024). The evolution of object detection methods. Engineering Applications of Artificial Intelligence, 133, 108458.
+5. Zou, Z., Chen, K., Shi, Z., Guo, Y., & Ye, J. (2023). Object detection in 20 years: A survey. Proceedings of the IEEE, 111(3), 257-276.
     
 
 

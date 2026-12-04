@@ -62,12 +62,15 @@
 ---
 
 ### 第二階段：幾何與像素級基礎運算（CH3 – CH6）
-針對單張或多張影像進行空間座標變換與像素集合邏輯操作。
+針對單張或多張影像進行空間座標變換、像素算術與集合邏輯操作，奠定後續影像分析的前處理基礎。
 
 * **CH3_幾何轉換**：涵蓋仿射變換（Affine Transformation：平移、旋轉、縮放、錯切）、透視變換（Perspective Transformation / Homography）與影像插值演算法（最近鄰、雙線性、雙三次插值）。
-* **CH4_影像算數與邏輯運算**：實作影像加減乘除、Alpha 混合（Blending）、位元邏輯運算（AND、OR、XOR、NOT）以及 ROI（感興趣區域）遮罩（Masking）合成技術。
-* **CH5_閾值處理**：從全域固定閾值（Global Thresholding）、Otsu 大津演算法（自動尋找最佳雙峰閾值），進階至自適應局部閾值（Adaptive Thresholding）以克服不均勻光照問題。
-* **CH6_形態學**：基於集合論的二值與灰階影像處理，包含侵蝕（Erosion）、膨脹（Dilation）、開運算（Opening）、閉運算（Closing）、梯度(Gradient)、頂帽（Top-hat）與黑帽（Black-hat）運算，用於去除雜訊與修補物件輪廓。
+  
+* **CH4_影像算術與邏輯運算**：實作影像加減乘除（探討飽和運算與溢位處理）、Alpha 混合（Blending）、位元邏輯運算（AND、OR、XOR、NOT）以及 ROI（感興趣區域）遮罩（Masking）合成技術。
+ 
+* **CH5_閾值處理**：從全域固定閾值（Global Thresholding）、Otsu 大津演算法（自動尋找最佳雙峰閾值），進階至自適應局部閾值（Adaptive Thresholding）以克服不均勻光照問題，並可結合色彩範圍閾值（inRange）進行目標提取。
+ 
+* **CH6_形態學**：基於集合論與結構元素（Structuring Element）的二值與灰階影像處理，包含侵蝕（Erosion）、膨脹（Dilation）、開運算（Opening）、閉運算（Closing）、形態學梯度（Gradient）、頂帽（Top-hat）與黑帽（Black-hat）運算，用於去除雜訊與修補物件輪廓。
 
 ---
 
@@ -90,9 +93,13 @@
 銜接現代 AI 視覺辨識技術，利用 OpenCV 5.x 整合 ONNX 與 PyTorch 生態系，涵蓋高效能模型推論與端到端訓練流程，全面掌握現代電腦視覺的核心應用。
 
 * **CH12_深度學習**：掌握 OpenCV dnn 模組架構，學習載入 ONNX 與 PyTorch 匯出模型，進行影像前處理（blobFromImage）、硬體後端加速（CUDA）與推論效能優化。
+  
 * **CH13_影像分類**：介紹主流分類骨幹網路與遷移學習概念，並以醫學影像（如 X 光、眼底鏡、病理切片）為實戰案例；針對低對比度與背景雜訊特性，結合 ROI 自動裁切與 CLAHE 增強，封裝至醫療深度學習框架 MONAI 進行訓練，最後透過臨床評估指標（混淆矩陣、敏感度/特異度、ROC/AUC）完成端到端分類實驗。
+  
 * **CH14_物體偵測**：解析並實作基於錨點（Anchor-based）、無錨點（Anchor-free）至端到端架構（如 YOLO 系列、DETR 系列），掌握邊界框視覺化、後處理機制（如非極大值抑制 NMS）與偵測評估指標（IoU、mAP）。
+  
 * **CH15_影像分割**：從傳統分水嶺演算法（Watershed）與 GrabCut 互動式前景提取切入，進一步延伸至深度學習像素級分割，涵蓋語意分割（Semantic Segmentation）、實例分割（Instance Segmentation），以及整合「背景區域（Stuff）」與「獨立物件（Things）」的全景分割（Panoptic Segmentation）實作與指標評估（IoU、Dice）。
+  
 * **CH16_物體追蹤**：從單目標追蹤（傳統光流法如 Lucas-Kanade、卡爾曼濾波器狀態預測與 OpenCV Tracker API）出發，進一步結合偵測器延伸至現代多目標追蹤（MOT，如 ByteTrack / DeepSORT 概念），實現動態視訊追蹤。
 
 ---

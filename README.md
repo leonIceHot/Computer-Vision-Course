@@ -165,7 +165,7 @@
 9. Szeliski, R. (2022). [Computer Vision: Algorithms and Applications (2nd ed.)](https://link.springer.com/book/10.1007/978-3-030-34372-9). Springer.
 10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
 11. Zhang, Y. J. (2023). [3-D Computer Vision: Principles, Algorithms and Applications](https://link.springer.com/book/10.1007/978-981-19-7580-6). Springer.
-12. Zhang, Y. J. (2024). [3D Computer Vision: Foundations and Advanced Methodologies](https://link.springer.com/book/10.1007/978-981-19-7603-2) (pp. 1-469). Singapore: Springer.
+12. Zhang, Y. J. (2024). [3D Computer Vision: Foundations and Advanced Methodologies](https://link.springer.com/book/10.1007/978-981-19-7603-2). Singapore: Springer.
 13. Torralba, A., Isola, P., & Freeman, W. T. (2024). [Foundations of Computer Vision](https://visionbook.mit.edu/). MIT Press.    
 14. Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
 15. Digital Image Processing Using Python: A comprehensive guide to the fundamentals of digital image processing (2025)

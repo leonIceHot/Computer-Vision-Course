@@ -158,9 +158,9 @@
 5. Illustrated Handbook of Digital Image Processing (2019)
 6. Tyler, Christopher W. (2019). *Computer Vision: From Surfaces to 3D Objects*. CRC Press.
 7. Distante, A., Distante, C., Distante, W., & Wheeler. (2020). Handbook of image processing and computer vision (Vol. 432).  Gemany: Springer International Publishing.
-   - Volume 1 From Energy to Image 
-   - Volume 2 From Image to Pattern 
-   - Volume 3 From Pattern to Object
+   - [Volume 1 From Energy to Image](https://link.springer.com/book/10.1007/978-3-030-38148-6) 
+   - [Volume 2 From Image to Pattern](https://link.springer.com/book/10.1007/978-3-030-42374-2) 
+   - [Volume 3 From Pattern to Object](https://link.springer.com/book/10.1007/978-3-030-42378-0)
 8. Thiruvathukal, G. K., Lu, Y. H., Kim, J., Chen, Y., & Chen, B. (2022). Low-power computer vision: improve the efficiency  of artificial intelligence.
 9. Szeliski, R. (2022). [Computer Vision: Algorithms and Applications (2nd ed.)](https://link.springer.com/book/10.1007/978-3-030-34372-9). Springer.
 10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.

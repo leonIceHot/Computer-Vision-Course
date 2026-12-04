@@ -106,7 +106,7 @@
 ### 第六階段: 視覺系統部署與工程化 （CH21 – CH23）
 跨越實驗室演算法驗證與實際產線落地之間的效能與工程鴻溝，從底層異質硬體加速到雲端原生 MLOps 部署，全面掌握產業級 AI 視覺系統的開發與維運實務。整合前五階段的傳統影像處理、深度學習推論、3D 視覺與邊緣部署技術，針對四大主流產業場景，完成從需求定義、演算法串接、效能調校到介面封裝的端到端（End-to-End）專案開發。
 
-* **CH21_邊緣運算與推論效能優化**：聚焦於電腦視覺模型在邊緣端落地時所面臨的即時性與低延遲挑戰，突破硬體算力與記憶體瓶頸。課程涵蓋低位元模型量化技術（FP32/ FP16 / INT8 / INT4），並深入整合 ONNX Runtime、TensorRT 與 TFLite 等跨硬體推論加速引擎，充分發揮 CPU、GPU 與 NPU 的異質運算效能；同時透過實作多執行緒非同步視訊串流架構與記憶體零拷貝（Zero-Copy）效能調校，全面消除 I/O 等待延遲，打造兼顧辨識精度與高幀率（FPS）的即時推論核心。
+* **CH21_邊緣運算與推論效能優化**：聚焦於電腦視覺模型在邊緣端落地時所面臨的即時性與低延遲挑戰，突破硬體算力與記憶體瓶頸。課程涵蓋低位元模型量化技術（FP32/ FP16 / INT8 / INT4），並深入整合 ONNX Runtime、TensorRT 與 LiteRT 等跨硬體推論加速引擎，充分發揮 CPU、GPU 與 NPU 的異質運算效能；同時透過實作多執行緒非同步視訊串流架構與記憶體零拷貝（Zero-Copy）效能調校，全面消除 I/O 等待延遲，打造兼顧辨識精度與高幀率（FPS）的即時推論核心。
 * **CH22_視覺系統部署與工程化**：聚焦於從「演算法原型」邁向「正式產線系統」的工程實務，完成 AI 視覺落地的最後一哩路。課程從大規模運算切入，涵蓋分散式資料處理與平行訓練（Ray / Spark），並透過動態批次處理與專用推論伺服器（如 Triton），建構高併發、高吞吐的微服務架構；同時導入 Docker、Kubernetes、Terraform 與 CI/CD 自動化管線，整合資料版本控管、GPU 資源排程、異常容錯與線上監控，確保視覺服務具備高穩定性、可重現性與擴展能力。
 * **CH23_端到端產業專題實戰（Capstone Project）**：綜合運用傳統影像處理、深度學習與部署技術，完成完整系統開發（如智慧製造 AOI 瑕疵檢測、智慧交通即時車流與車牌辨識，或醫療影像輔助判讀系統），涵蓋 API 服務封裝、例外容錯處理與即時監控視覺化。
 
@@ -146,24 +146,46 @@
 
 ### 線上官方資源
 * 📖 [OpenCV 5.0 官方文檔](https://docs.opencv.org/5.0)
+* 📖 [Ultralytics YOLO 官方文檔](https://docs.ultralytics.com/models)
+* 📖 [LiteRT 官方文檔](https://developers.google.com/edge/litert)
 
-### 參考書目
-1. Rafael C. Gonzalez, Richard E. Woods (2017). *Digital Image Processing* (4th ed.). Pearson FT Press.
-2. Davies, E. R. (2017). *Computer Vision: Principles, Algorithms, Applications, Learning* (5th ed.). Academic Press.
-3. Tyler, Christopher W. (2019). *Computer Vision: From Surfaces to 3D Objects*. CRC Press.
-4. Szeliski, R. (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer.
+### 參考書目 
+#### Computer Vision and Image Processing
+1. The Image Processing Handbook, 7th Edition (2016)
+2. Rafael C. Gonzalez, Richard E. Woods (2017). *Digital Image Processing* (4th ed.). Pearson FT Press.
+3. Davies, E. R. (2017). *Computer Vision: Principles, Algorithms, Applications, Learning* (5th ed.). Academic Press.
+4. Tyagi, V. (2018). Understanding digital image processing (Vol. 1). Boca Raton: CRC Press.
+5. Illustrated Handbook of Digital Image Processing (2019)
+6. Tyler, Christopher W. (2019). *Computer Vision: From Surfaces to 3D Objects*. CRC Press.
+7. Distante, A., Distante, C., Distante, W., & Wheeler. (2020). Handbook of image processing and computer vision (Vol. 432).  Gemany: Springer International Publishing.
+   - Volume 1 From Energy to Image 
+   - Volume 2 From Image to Pattern 
+   - Volume 3 From Pattern to Object
+8. Thiruvathukal, G. K., Lu, Y. H., Kim, J., Chen, Y., & Chen, B. (2022). Low-power computer vision: improve the efficiency  of artificial intelligence.
+9. Szeliski, R. (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer.
    - https://link.springer.com/book/10.1007/978-3-030-34372-9
-6. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
-7. Zhang, Y. J. (2023). *3-D Computer Vision: Principles, Algorithms and Applications*. Springer.
+10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
+11. Zhang, Y. J. (2023). *3-D Computer Vision: Principles, Algorithms and Applications*. Springer.
    - https://link.springer.com/book/10.1007/978-981-19-7580-6
-8. Torralba, A., Isola, P., & Freeman, W. T. (2024). *Foundations of Computer Vision*. MIT Press.
+11. Zhang, Y. J. (2024). 3D Computer Vision: Foundations and Advanced Methodologies (pp. 1-469). Singapore: Springer.
+   - https://link.springer.com/book/10.1007/978-981-19-7603-2
+12.  Torralba, A., Isola, P., & Freeman, W. T. (2024). *Foundations of Computer Vision*. MIT Press.
    - https://visionbook.mit.edu/
-10. Nixon, M., & Aguado, A. S. (2025). *Feature Extraction and Image Processing for Computer Vision* (5th ed.). Academic Press.
-11. Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI 
+13.  Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
+14. Digital Image Processing Using Python: A comprehensive guide to the fundamentals of digital image processing (2025)
+15. Mastering Computer Vision with PyTorch 2.0: Discover, Design, and Build Cutting-Edge High Performance Computer Vision Solutions with PyTorch 2.0 and Deep Learning Techniques (2025)
+16. Nixon, M., & Aguado, A. S. (2025). *Feature Extraction and Image Processing for Computer Vision* (5th ed.). Academic Press.
+17. Digital Image Processing and Analysis: Digital Image Enhancement, Restoration and Compression (4th ed.) (2025)
+18. Image Processing and Computer Vision Masterclass with Python: Learn advanced image processing techniques, computer vision fundamentals, and applications (2025)
+19. Hands-On Image Processing and Computer Vision with Python: From image processing fundamentals to modern computer vision and generative AI, 2/e (Paperback) (2026)
+20. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
+
+#### Machine Learning Systems:
+1. Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI 
     - https://github.com/harvard-edge/cs249r_book
-12. Vijay Janapa Reddi (2026). *Introduction to Machine Learning Systems*. The MIT Press
+2. Vijay Janapa Reddi (2026). *Introduction to Machine Learning Systems*. The MIT Press
     - https://mlsysbook.ai/vol1/
-13. Vijay Janapa Reddi (2027). *Scaling Machine Learning Systems*. The MIT Press
+3. Vijay Janapa Reddi (2027). *Scaling Machine Learning Systems*. The MIT Press
     -  https://mlsysbook.ai/vol2/
 
 

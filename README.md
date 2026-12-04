@@ -167,18 +167,18 @@
 10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
 11. Zhang, Y. J. (2023). *3-D Computer Vision: Principles, Algorithms and Applications*. Springer.
    - https://link.springer.com/book/10.1007/978-981-19-7580-6
-11. Zhang, Y. J. (2024). 3D Computer Vision: Foundations and Advanced Methodologies (pp. 1-469). Singapore: Springer.
+12. Zhang, Y. J. (2024). 3D Computer Vision: Foundations and Advanced Methodologies (pp. 1-469). Singapore: Springer.
    - https://link.springer.com/book/10.1007/978-981-19-7603-2
-12.  Torralba, A., Isola, P., & Freeman, W. T. (2024). *Foundations of Computer Vision*. MIT Press.
+13.  Torralba, A., Isola, P., & Freeman, W. T. (2024). *Foundations of Computer Vision*. MIT Press.
    - https://visionbook.mit.edu/
-13.  Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
-14. Digital Image Processing Using Python: A comprehensive guide to the fundamentals of digital image processing (2025)
-15. Mastering Computer Vision with PyTorch 2.0: Discover, Design, and Build Cutting-Edge High Performance Computer Vision Solutions with PyTorch 2.0 and Deep Learning Techniques (2025)
-16. Nixon, M., & Aguado, A. S. (2025). *Feature Extraction and Image Processing for Computer Vision* (5th ed.). Academic Press.
-17. Digital Image Processing and Analysis: Digital Image Enhancement, Restoration and Compression (4th ed.) (2025)
-18. Image Processing and Computer Vision Masterclass with Python: Learn advanced image processing techniques, computer vision fundamentals, and applications (2025)
-19. Hands-On Image Processing and Computer Vision with Python: From image processing fundamentals to modern computer vision and generative AI, 2/e (Paperback) (2026)
-20. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
+14.  Neural Network Computer Vision with Opencv 5: Build Computer Vision Solutions Using Python and Dnn Module (2024)
+15. Digital Image Processing Using Python: A comprehensive guide to the fundamentals of digital image processing (2025)
+16. Mastering Computer Vision with PyTorch 2.0: Discover, Design, and Build Cutting-Edge High Performance Computer Vision Solutions with PyTorch 2.0 and Deep Learning Techniques (2025)
+17. Nixon, M., & Aguado, A. S. (2025). *Feature Extraction and Image Processing for Computer Vision* (5th ed.). Academic Press.
+18. Digital Image Processing and Analysis: Digital Image Enhancement, Restoration and Compression (4th ed.) (2025)
+19. Image Processing and Computer Vision Masterclass with Python: Learn advanced image processing techniques, computer vision fundamentals, and applications (2025)
+20. Hands-On Image Processing and Computer Vision with Python: From image processing fundamentals to modern computer vision and generative AI, 2/e (Paperback) (2026)
+21. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
 
 #### Machine Learning Systems:
 1. Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI 

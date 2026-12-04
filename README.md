@@ -175,7 +175,7 @@
 19. Image Processing and Computer Vision Masterclass with Python: Learn advanced image processing techniques, computer vision fundamentals, and applications (2025)
 20. Hands-On Image Processing and Computer Vision with Python: From image processing fundamentals to modern computer vision and generative AI, 2/e (Paperback) (2026)
 21. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
-22. Azimi-Sadjadi, M. R. (2026). Digital Image Processing: Theory, Practice, and AI Applications. John Wiley & Sons.
+22. Azimi-Sadjadi, M. R. (2026). [Digital Image Processing: Theory, Practice, and AI Applications](https://onlinelibrary.wiley.com/doi/book/10.1002/9781394240470). John Wiley & Sons.
 
 #### Machine Learning Systems
 1. [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI](https://github.com/harvard-edge/cs249r_book)

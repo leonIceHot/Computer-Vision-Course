@@ -177,6 +177,16 @@
 21. Learning OpenCV 5 Computer Vision with Python - Fourth Edition (2026)
 22. Azimi-Sadjadi, M. R. (2026). [Digital Image Processing: Theory, Practice, and AI Applications](https://onlinelibrary.wiley.com/doi/book/10.1002/9781394240470). John Wiley & Sons.
 
+#### MLOps
+1. Practical MLOps: Operationalizing Machine Learning Models (2021)
+2. Introducing Mlops: How to Scale Machine Learning in the Enterprise (2021)
+3. Engineering MLOps Rapidly build, test, and manage production-ready machine learning life cycles at scale (2021)
+4. Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications (2023)
+5. Mastering MLOps Architecture: From Code to Deployment: Manage the Production Cycle of Continual Learning ML Models with MLOps (2024)
+6. Implementing MLOps in the Enterprise A Production-First Approach (2024)
+7. Mastering MLOps Architecture: From Code to Deployment: Manage the Production Cycle of Continual Learning ML Models with MLOps (2024)
+8. Machine Learning Platform Engineering Build an internal developer platform for ML and AI systems (2026)
+
 #### Machine Learning Systems
 1. [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI](https://github.com/harvard-edge/cs249r_book)
 2. Vijay Janapa Reddi (2026). [Introduction to Machine Learning Systems](https://mlsysbook.ai/vol1/). The MIT Press

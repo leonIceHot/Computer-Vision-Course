@@ -162,8 +162,7 @@
    - Volume 2 From Image to Pattern 
    - Volume 3 From Pattern to Object
 8. Thiruvathukal, G. K., Lu, Y. H., Kim, J., Chen, Y., & Chen, B. (2022). Low-power computer vision: improve the efficiency  of artificial intelligence.
-9. Szeliski, R. (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer.
-   - https://link.springer.com/book/10.1007/978-3-030-34372-9
+9. Szeliski, R. (2022). [Computer Vision: Algorithms and Applications (2nd ed.)](https://link.springer.com/book/10.1007/978-3-030-34372-9). Springer.
 10. Zhang, Y. J. (2022). *2-D Computer Vision: Principles, Algorithms and Applications*. World Scientific Pub.
 11. Zhang, Y. J. (2023). [3-D Computer Vision: Principles, Algorithms and Applications](https://link.springer.com/book/10.1007/978-981-19-7580-6). Springer.
 12. Zhang, Y. J. (2024). [3D Computer Vision: Foundations and Advanced Methodologies](https://link.springer.com/book/10.1007/978-981-19-7603-2) (pp. 1-469). Singapore: Springer.

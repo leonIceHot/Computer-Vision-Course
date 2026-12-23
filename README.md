@@ -87,30 +87,7 @@
 
 ## 三、 教材架構
 > 本實驗教材以 OpenCV 5.x 作為貫穿核心實作工具，從最底層的像素矩陣出發，循序漸進地涵蓋經典數位影像處理、現代深度學習、3D 幾何與多模態基礎模型，最終延伸至邊緣運算加速、MLOps 系統工程化與跨領域產業專題，共計 25 個單元（CH0 – CH23）的螺旋式學習路徑，系統性劃分為以下六大教學階段
-
-```mermaid
-flowchart TD
-    Core["貫穿主軸：OpenCV 5.x 核心框架 ＋ AI 輔助開發（Claude / Gemini / ChatGPT）"]
-
-    subgraph Track1 ["基礎與 2D 視覺核心（CH0 – CH16）"]
-        direction LR
-        S1["第一階段：基礎入門與數位影像本質<br/>（CH0 – CH2）<br/>環境與繪圖 · 取樣量化 · 色彩空間"]
-        S2["第二階段：幾何與像素級基礎運算<br/>（CH3 – CH6）<br/>幾何轉換 · 算術運算 · 閾值 · 形態學"]
-        S3["第三階段：從空間域轉換至頻率域<br/>（CH7 – CH11）<br/>空間域 · 邊緣 · 輪廓 · 頻率域 · 增強"]
-        S4["第四階段：深度學習與高階視覺辨識<br/>（CH12 – CH16）<br/>DNN · 分類 · 偵測 · 分割 · 追蹤"]
-        S1 --> S2 --> S3 --> S4
-    end
-
-    subgraph Track2 ["進階 3D、多模態與工程落地（CH17 – CH23）"]
-        direction LR
-        S5["第五階段：從 3D 幾何視覺到多模態模型（CH17 – CH20）<br/>相機校正 · 深度估計 · 場景重建 · 多模態"]
-        S6["第六階段：視覺系統部署與工程化（CH21 – CH23）<br/>邊緣運算 · MLOps · 產業專題"]
-        S5 --> S6
-    end
-
-    Core -.-> Track1
-    Track1 --> Track2
-```
+<img width="1136" height="534" alt="image" src="https://github.com/user-attachments/assets/62cbb8f4-ec59-4778-8d2c-30e9c51c0d00" />
 
 ### 第一階段：基礎入門與數位影像本質（CH0 – CH2）
 > 建立開發環境、AI 協作工作流與資料結構認知，理解電腦如何「看見」、量化並儲存視覺資訊。
